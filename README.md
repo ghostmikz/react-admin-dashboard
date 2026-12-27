@@ -1,32 +1,31 @@
-# 🚀 Smart Admin
+# React Admin Dashboard
 
-A minimalist React dashboard built with Next.js 15. This project shows how to manage users and system settings using a custom UI library and zero external CSS files.
+An admin dashboard built on its own small React component library.
 
-## ⚡ Quick Start
+## Features
 
-* **Install:** `npm install`
-* **Run:** `npm run dev`
-* **Test the Flow:**
+- Dashboard, users, history, profile and settings pages
+- Login and register pages
+- User table with search, and a form for new users
+- Toast message when settings are saved
+- Shared components: sidebar, top bar, table, inputs, select, buttons and cards
 
-  * **Dashboard:** View system metrics and navigation.
-  * **Users:** Add or edit users in the table. Searching "Admin" will filter the list instantly.
-  * **Settings:** Change system names and toggle notifications. Click "Хадгалах" to see the React Toast in action.
+It is a UI demo, so there is no backend.
 
-## ✨ Key Features
+## Built with
 
-* **Smart Components:** Reusable SmartSidebar, SmartTable, and SmartInput built for speed.
-* **Role Management:** Built-in UI states for Admin, Editor, and User roles.
-* **Feedback System:** Native React Toast notifications for all successful actions.
+Next.js (App Router), React and TypeScript, in an npm workspace.
 
-## 🛠️ Tech Stack
+## Run
 
-* React 19 (Frontend Library)
-* Next.js 15 (App Router & Framework)
-* TypeScript (Static Typing)
-* Custom UI Kit (Internal Shared Components)
+```bash
+npm install
+npm run dev
+```
 
-## 📁 Key Routes
+## Project structure
 
-* `/dashboard` — Analytics overview.
-* `/users` — Full user management with search.
-* `/settings` — System-wide configuration.
+```
+apps/admin/    the dashboard
+packages/ui/   the component library
+```
